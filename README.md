@@ -2,7 +2,9 @@
 
 ## A Network Penetration Testing Toolkit
 
-A comprehensive GUI-based toolkit for network penetration testing, including scanning, ARP spoofing, DoS and DDoS attack simulations.
+> **Authorized use only.** NetStrike is a learning and lab tool for networks you own or have written permission to test. Running its spoofing or traffic-flood features against anyone else's network is illegal in most countries.
+
+A GUI-based toolkit for practising network penetration testing in a lab: scanning, ARP spoofing, and DoS and DDoS attack simulations, with a PDF report at the end.
 
 ## Features
 
@@ -40,6 +42,6 @@ python Project.py
 - If you encounter issues with Scapy, try reinstalling Npcap with all options enabled
 
 
-## Note
+## Responsible use
 
-This tool is intended for educational purposes and authorized penetration testing only.
+This tool is intended for educational purposes and authorized penetration testing only. Use it on your own lab machines or on systems where you have written permission from the owner. The author is not responsible for misuse.
